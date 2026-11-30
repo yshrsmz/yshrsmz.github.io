@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795652716820,
+  "updated_at": 1795998545856,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
@@ -7,11 +7,21 @@
   },
   "prs": [
     {
+      "repo": "yshrsmz/unorm-dart",
+      "title": "fix: exclude U+D7A4 from the Hangul syllable range",
+      "url": "https://github.com/yshrsmz/unorm-dart/pull/102",
+      "created_at": "2026-11-27T00:44:29Z",
+      "state": "merged",
+      "number": 102,
+      "type": "User",
+      "stars": 16
+    },
+    {
       "repo": "yshrsmz/cc-plugins",
       "title": "fix(github): branch-cleanup で PR head の祖先の先端をマージ済みとして消す",
       "url": "https://github.com/yshrsmz/cc-plugins/pull/45",
       "created_at": "2026-11-24T10:17:53Z",
-      "state": "open",
+      "state": "merged",
       "number": 45,
       "type": "User",
       "stars": 0
@@ -495,16 +505,6 @@
       "number": 67,
       "type": "User",
       "stars": 1
-    },
-    {
-      "repo": "AndroidDagashi/androiddagashi.github.io",
-      "title": "ci: typecheck all workspaces (fix sns-updater tsconfig) and parallelize build steps",
-      "url": "https://github.com/AndroidDagashi/androiddagashi.github.io/pull/801",
-      "created_at": "2026-10-16T13:59:30Z",
-      "state": "merged",
-      "number": 801,
-      "type": "Organization",
-      "stars": 10
     }
   ]
 }
