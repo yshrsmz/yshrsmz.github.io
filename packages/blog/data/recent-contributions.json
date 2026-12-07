@@ -1,11 +1,31 @@
 {
-  "updated_at": 1796258076438,
+  "updated_at": 1796603274004,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
     "avatar": "https://avatars.githubusercontent.com/u/654889?v=4"
   },
   "prs": [
+    {
+      "repo": "yshrsmz/mewbell",
+      "title": "chore(deps): @fission-ai/openspec を 2.3.0 に上げて cross-spawn の脆弱性を解消する",
+      "url": "https://github.com/yshrsmz/mewbell/pull/116",
+      "created_at": "2026-12-06T07:05:29Z",
+      "state": "merged",
+      "number": 116,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "ci: run PR title validation on pull_request",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/394",
+      "created_at": "2026-12-04T03:45:14Z",
+      "state": "merged",
+      "number": 394,
+      "type": "User",
+      "stars": 1223
+    },
     {
       "repo": "yshrsmz/mewbell",
       "title": "feat!: 対応 OS の下限を macOS 27 に上げ、arm64 だけでビルドする（update-minimum-macos-27）",
@@ -84,7 +104,7 @@
       "state": "merged",
       "number": 388,
       "type": "User",
-      "stars": 1224
+      "stars": 1223
     },
     {
       "repo": "yshrsmz/cc-plugins",
@@ -483,26 +503,6 @@
       "created_at": "2026-10-17T05:42:31Z",
       "state": "merged",
       "number": 35,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "feat: space out batched thread actions by one second",
-      "url": "https://github.com/yshrsmz/mewbell/pull/69",
-      "created_at": "2026-10-17T05:21:05Z",
-      "state": "merged",
-      "number": 69,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "fix(exec): 分かれたブランチの push が断られたときの案内から p を外す",
-      "url": "https://github.com/yshrsmz/mewgit/pull/203",
-      "created_at": "2026-10-17T04:59:39Z",
-      "state": "merged",
-      "number": 203,
       "type": "User",
       "stars": 0
     }
