@@ -1,11 +1,211 @@
 {
-  "updated_at": 1793233851485,
+  "updated_at": 1796603274004,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
     "avatar": "https://avatars.githubusercontent.com/u/654889?v=4"
   },
   "prs": [
+    {
+      "repo": "yshrsmz/mewbell",
+      "title": "chore(deps): @fission-ai/openspec を 2.3.0 に上げて cross-spawn の脆弱性を解消する",
+      "url": "https://github.com/yshrsmz/mewbell/pull/116",
+      "created_at": "2026-12-06T07:05:29Z",
+      "state": "merged",
+      "number": 116,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "ci: run PR title validation on pull_request",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/394",
+      "created_at": "2026-12-04T03:45:14Z",
+      "state": "merged",
+      "number": 394,
+      "type": "User",
+      "stars": 1223
+    },
+    {
+      "repo": "yshrsmz/mewbell",
+      "title": "feat!: 対応 OS の下限を macOS 27 に上げ、arm64 だけでビルドする（update-minimum-macos-27）",
+      "url": "https://github.com/yshrsmz/mewbell/pull/112",
+      "created_at": "2026-11-30T15:16:02Z",
+      "state": "merged",
+      "number": 112,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/mewbell",
+      "title": "fix(ci): リリースのビルドの Xcode を 27.2 の正式版に上げる",
+      "url": "https://github.com/yshrsmz/mewbell/pull/110",
+      "created_at": "2026-11-30T15:02:47Z",
+      "state": "merged",
+      "number": 110,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/mewbell",
+      "title": "perf: 未読が多いときの一覧の描画を軽くする（update-thread-list-rendering）",
+      "url": "https://github.com/yshrsmz/mewbell/pull/107",
+      "created_at": "2026-11-30T06:05:14Z",
+      "state": "merged",
+      "number": 107,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/unorm-dart",
+      "title": "fix: exclude U+D7A4 from the Hangul syllable range",
+      "url": "https://github.com/yshrsmz/unorm-dart/pull/102",
+      "created_at": "2026-11-27T00:44:29Z",
+      "state": "merged",
+      "number": 102,
+      "type": "User",
+      "stars": 16
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(github): branch-cleanup で PR head の祖先の先端をマージ済みとして消す",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/45",
+      "created_at": "2026-11-24T10:17:53Z",
+      "state": "merged",
+      "number": 45,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(github): branch-cleanup の先端 SHA 照会を remote のホストに向ける",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/44",
+      "created_at": "2026-11-21T09:34:39Z",
+      "state": "merged",
+      "number": 44,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "feat(github): branch-cleanup で別名 push のブランチを先端 SHA で照合する",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/42",
+      "created_at": "2026-11-21T07:14:42Z",
+      "state": "merged",
+      "number": 42,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "fix: use a valid Gradle Plugin Portal tag for Kotlin Multiplatform",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/388",
+      "created_at": "2026-11-20T05:39:18Z",
+      "state": "merged",
+      "number": 388,
+      "type": "User",
+      "stars": 1223
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "feat(github)!: branch-cleanup で失うものが無いブランチも消す",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/41",
+      "created_at": "2026-11-12T08:29:36Z",
+      "state": "merged",
+      "number": 41,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "AndroidDagashi/androiddagashi.github.io",
+      "title": "ci(update_api): schedule in JST and avoid minute 0",
+      "url": "https://github.com/AndroidDagashi/androiddagashi.github.io/pull/822",
+      "created_at": "2026-11-08T12:14:52Z",
+      "state": "merged",
+      "number": 822,
+      "type": "Organization",
+      "stars": 10
+    },
+    {
+      "repo": "yshrsmz/mewbell",
+      "title": "ci: write the mise version with the v prefix so Renovate can update its sha256",
+      "url": "https://github.com/yshrsmz/mewbell/pull/89",
+      "created_at": "2026-10-30T15:18:00Z",
+      "state": "merged",
+      "number": 89,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(meta): surface reusable workflows as skill candidates",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/40",
+      "created_at": "2026-10-30T01:05:32Z",
+      "state": "merged",
+      "number": 40,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/changelog-compose",
+      "title": "fix(changelog): parse in place in previews and screenshot tests",
+      "url": "https://github.com/yshrsmz/changelog-compose/pull/144",
+      "created_at": "2026-10-29T11:26:58Z",
+      "state": "merged",
+      "number": 144,
+      "type": "User",
+      "stars": 6
+    },
+    {
+      "repo": "yshrsmz/changelog-compose",
+      "title": "feat(changelog): add ioDispatcher parameter to ChangelogContent",
+      "url": "https://github.com/yshrsmz/changelog-compose/pull/143",
+      "created_at": "2026-10-29T05:25:31Z",
+      "state": "merged",
+      "number": 143,
+      "type": "User",
+      "stars": 6
+    },
+    {
+      "repo": "yshrsmz/yshrsmz.github.io",
+      "title": "chore(biome): migrate linter.rules.recommended to preset",
+      "url": "https://github.com/yshrsmz/yshrsmz.github.io/pull/553",
+      "created_at": "2026-10-29T05:08:35Z",
+      "state": "open",
+      "number": 553,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/kover-report-action",
+      "title": "chore: keep @types/node at 24 to match runs.using node24",
+      "url": "https://github.com/yshrsmz/kover-report-action/pull/237",
+      "created_at": "2026-10-29T05:08:32Z",
+      "state": "open",
+      "number": 237,
+      "type": "User",
+      "stars": 2
+    },
+    {
+      "repo": "yshrsmz/yshrsmz.github.io",
+      "title": "chore: upgrade Node.js to 26 and keep action-create-scrap types at 24",
+      "url": "https://github.com/yshrsmz/yshrsmz.github.io/pull/552",
+      "created_at": "2026-10-29T04:45:22Z",
+      "state": "merged",
+      "number": 552,
+      "type": "User",
+      "stars": 1
+    },
+    {
+      "repo": "yshrsmz/yshrsmz.github.io",
+      "title": "fix: keep Biome 2.6 scope to JS/TS/JSON",
+      "url": "https://github.com/yshrsmz/yshrsmz.github.io/pull/551",
+      "created_at": "2026-10-29T04:45:19Z",
+      "state": "open",
+      "number": 551,
+      "type": "User",
+      "stars": 1
+    },
     {
       "repo": "yshrsmz/yshrsmz.github.io",
       "title": "chore(action-create-scrap): run on node24 and drop unused deps",
@@ -64,7 +264,7 @@
       "state": "merged",
       "number": 138,
       "type": "User",
-      "stars": 5
+      "stars": 6
     },
     {
       "repo": "yshrsmz/mewgit",
@@ -244,7 +444,7 @@
       "state": "merged",
       "number": 135,
       "type": "User",
-      "stars": 5
+      "stars": 6
     },
     {
       "repo": "yshrsmz/changelog-compose",
@@ -254,7 +454,7 @@
       "state": "merged",
       "number": 134,
       "type": "User",
-      "stars": 5
+      "stars": 6
     },
     {
       "repo": "yshrsmz/mewbell",
@@ -303,206 +503,6 @@
       "created_at": "2026-10-17T05:42:31Z",
       "state": "merged",
       "number": 35,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "feat: space out batched thread actions by one second",
-      "url": "https://github.com/yshrsmz/mewbell/pull/69",
-      "created_at": "2026-10-17T05:21:05Z",
-      "state": "merged",
-      "number": 69,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "fix(exec): 分かれたブランチの push が断られたときの案内から p を外す",
-      "url": "https://github.com/yshrsmz/mewgit/pull/203",
-      "created_at": "2026-10-17T04:59:39Z",
-      "state": "merged",
-      "number": 203,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "fix(git_read): reflog の読み取りが無いファイルを作らないようにする",
-      "url": "https://github.com/yshrsmz/mewgit/pull/202",
-      "created_at": "2026-10-17T03:35:42Z",
-      "state": "merged",
-      "number": 202,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "fix: align the account heading text on one baseline",
-      "url": "https://github.com/yshrsmz/mewbell/pull/68",
-      "created_at": "2026-10-17T03:25:46Z",
-      "state": "merged",
-      "number": 68,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "fix: withdraw the notifications of threads removed together in one call",
-      "url": "https://github.com/yshrsmz/mewbell/pull/67",
-      "created_at": "2026-10-16T16:30:44Z",
-      "state": "merged",
-      "number": 67,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "AndroidDagashi/androiddagashi.github.io",
-      "title": "ci: typecheck all workspaces (fix sns-updater tsconfig) and parallelize build steps",
-      "url": "https://github.com/AndroidDagashi/androiddagashi.github.io/pull/801",
-      "created_at": "2026-10-16T13:59:30Z",
-      "state": "merged",
-      "number": 801,
-      "type": "Organization",
-      "stars": 10
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "feat(remote): 巻き戻したブランチの force push を通し、force を追跡 ref の先端を取り込んだ形に絞る",
-      "url": "https://github.com/yshrsmz/mewgit/pull/201",
-      "created_at": "2026-10-16T12:48:02Z",
-      "state": "merged",
-      "number": 201,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "feat: align the account heading buttons and add mark all as done",
-      "url": "https://github.com/yshrsmz/mewbell/pull/66",
-      "created_at": "2026-10-16T12:12:07Z",
-      "state": "merged",
-      "number": 66,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "fix: match the later-waiting run scenario to the approval run search",
-      "url": "https://github.com/yshrsmz/mewbell/pull/65",
-      "created_at": "2026-10-16T10:14:45Z",
-      "state": "merged",
-      "number": 65,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "feat(ui): graph.ascii で枠線・省略の印・スピナーも ASCII に倒す",
-      "url": "https://github.com/yshrsmz/mewgit/pull/199",
-      "created_at": "2026-10-16T08:56:49Z",
-      "state": "merged",
-      "number": 199,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "docs: split requirements longer than 500 characters",
-      "url": "https://github.com/yshrsmz/mewbell/pull/64",
-      "created_at": "2026-10-16T07:10:37Z",
-      "state": "merged",
-      "number": 64,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "docs(plan): Homebrew の tap への同期が 0.1.1 で通ったのでチェックを付ける",
-      "url": "https://github.com/yshrsmz/mewgit/pull/198",
-      "created_at": "2026-10-16T06:00:08Z",
-      "state": "merged",
-      "number": 198,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "feat(release): Release を draft で作り、公開のあとに homebrew-tap へ Formula の更新を知らせる",
-      "url": "https://github.com/yshrsmz/mewgit/pull/197",
-      "created_at": "2026-10-16T05:36:36Z",
-      "state": "merged",
-      "number": 197,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/homebrew-tap",
-      "title": "feat: add the mewgit formula workflow",
-      "url": "https://github.com/yshrsmz/homebrew-tap/pull/10",
-      "created_at": "2026-10-16T05:36:20Z",
-      "state": "merged",
-      "number": 10,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "fix: keep the list width when the scroll bar appears",
-      "url": "https://github.com/yshrsmz/mewbell/pull/62",
-      "created_at": "2026-10-16T04:57:16Z",
-      "state": "merged",
-      "number": 62,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "feat: use GitHub's state colors for thread icons",
-      "url": "https://github.com/yshrsmz/mewbell/pull/61",
-      "created_at": "2026-10-16T02:54:10Z",
-      "state": "merged",
-      "number": 61,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/BuildKonfig",
-      "title": "chore(renovate): use shared renovate-config presets",
-      "url": "https://github.com/yshrsmz/BuildKonfig/pull/377",
-      "created_at": "2026-10-15T16:04:02Z",
-      "state": "merged",
-      "number": 377,
-      "type": "User",
-      "stars": 1223
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "fix(scripts): screen.py が全角の 2 桁目の印を消し残して 1 桁詰めるのを直す",
-      "url": "https://github.com/yshrsmz/mewgit/pull/196",
-      "created_at": "2026-10-15T14:59:06Z",
-      "state": "merged",
-      "number": 196,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "refactor: extract the API gateway from GitHubAPIClient (fix-api-client-gateway)",
-      "url": "https://github.com/yshrsmz/mewbell/pull/60",
-      "created_at": "2026-10-15T14:55:17Z",
-      "state": "merged",
-      "number": 60,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "docs(rules): 責務を移したリファクタの見張りは戻す変異で裁くことと、BSD sed の \\b を書く",
-      "url": "https://github.com/yshrsmz/mewgit/pull/195",
-      "created_at": "2026-10-15T14:22:10Z",
-      "state": "merged",
-      "number": 195,
       "type": "User",
       "stars": 0
     }
