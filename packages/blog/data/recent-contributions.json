@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796603274004,
+  "updated_at": 1796862474134,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
@@ -24,7 +24,7 @@
       "state": "merged",
       "number": 394,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/mewbell",
@@ -104,7 +104,7 @@
       "state": "merged",
       "number": 388,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/cc-plugins",
@@ -171,7 +171,7 @@
       "title": "chore(biome): migrate linter.rules.recommended to preset",
       "url": "https://github.com/yshrsmz/yshrsmz.github.io/pull/553",
       "created_at": "2026-10-29T05:08:35Z",
-      "state": "open",
+      "state": "merged",
       "number": 553,
       "type": "User",
       "stars": 1
