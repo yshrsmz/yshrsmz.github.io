@@ -1,11 +1,51 @@
 {
-  "updated_at": 1796862474134,
+  "updated_at": 1797208318130,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
     "avatar": "https://avatars.githubusercontent.com/u/654889?v=4"
   },
   "prs": [
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "feat: generate additional objects registered in konfigs",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/400",
+      "created_at": "2026-12-12T12:25:07Z",
+      "state": "open",
+      "number": 400,
+      "type": "User",
+      "stars": 1224
+    },
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "refactor(plugin): model generated objects as a list of task inputs",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/399",
+      "created_at": "2026-12-12T09:05:33Z",
+      "state": "merged",
+      "number": 399,
+      "type": "User",
+      "stars": 1224
+    },
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "fix(compiler): fail the build when writing a generated file fails",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/398",
+      "created_at": "2026-12-12T07:21:53Z",
+      "state": "merged",
+      "number": 398,
+      "type": "User",
+      "stars": 1224
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(github): pr-check と pr-reply の確認を質問ツールで行う",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/46",
+      "created_at": "2026-12-10T02:44:05Z",
+      "state": "merged",
+      "number": 46,
+      "type": "User",
+      "stars": 0
+    },
     {
       "repo": "yshrsmz/mewbell",
       "title": "chore(deps): @fission-ai/openspec を 2.3.0 に上げて cross-spawn の脆弱性を解消する",
@@ -201,7 +241,7 @@
       "title": "fix: keep Biome 2.6 scope to JS/TS/JSON",
       "url": "https://github.com/yshrsmz/yshrsmz.github.io/pull/551",
       "created_at": "2026-10-29T04:45:19Z",
-      "state": "open",
+      "state": "merged",
       "number": 551,
       "type": "User",
       "stars": 1
@@ -465,46 +505,6 @@
       "number": 73,
       "type": "User",
       "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "docs: add a testing guide in docs/testing.md (add-testing-guide)",
-      "url": "https://github.com/yshrsmz/mewbell/pull/72",
-      "created_at": "2026-10-18T05:00:04Z",
-      "state": "merged",
-      "number": 72,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "feat: mark the app name and version of debug builds",
-      "url": "https://github.com/yshrsmz/mewbell/pull/71",
-      "created_at": "2026-10-17T15:05:01Z",
-      "state": "merged",
-      "number": 71,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/mewbell",
-      "title": "feat: add the menu bar icon context menu",
-      "url": "https://github.com/yshrsmz/mewbell/pull/70",
-      "created_at": "2026-10-17T10:23:59Z",
-      "state": "merged",
-      "number": 70,
-      "type": "User",
-      "stars": 1
-    },
-    {
-      "repo": "yshrsmz/cc-plugins",
-      "title": "fix(github,meta): correct pr-check jq and drop stale defaults from review skills",
-      "url": "https://github.com/yshrsmz/cc-plugins/pull/35",
-      "created_at": "2026-10-17T05:42:31Z",
-      "state": "merged",
-      "number": 35,
-      "type": "User",
-      "stars": 0
     }
   ]
 }
