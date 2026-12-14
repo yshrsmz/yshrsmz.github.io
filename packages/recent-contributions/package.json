@@ -17,6 +17,6 @@
     "typescript": "7.0.2"
   },
   "dependencies": {
-    "octokit": "5.0.5"
+    "octokit": "5.0.7"
   }
 }
