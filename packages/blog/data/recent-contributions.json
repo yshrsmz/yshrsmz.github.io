@@ -1,11 +1,21 @@
 {
-  "updated_at": 1797812925839,
+  "updated_at": 1798071746486,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
     "avatar": "https://avatars.githubusercontent.com/u/654889?v=4"
   },
   "prs": [
+    {
+      "repo": "AndroidDagashi/androiddagashi.github.io",
+      "title": "ci: serialize GitHub Pages deployments",
+      "url": "https://github.com/AndroidDagashi/androiddagashi.github.io/pull/865",
+      "created_at": "2026-12-22T23:05:43Z",
+      "state": "open",
+      "number": 865,
+      "type": "Organization",
+      "stars": 10
+    },
     {
       "repo": "yshrsmz/mewgit",
       "title": "docs: align minimum release age with shared renovate config",
@@ -154,7 +164,7 @@
       "state": "merged",
       "number": 400,
       "type": "User",
-      "stars": 1225
+      "stars": 1223
     },
     {
       "repo": "yshrsmz/BuildKonfig",
@@ -164,7 +174,7 @@
       "state": "merged",
       "number": 399,
       "type": "User",
-      "stars": 1225
+      "stars": 1223
     },
     {
       "repo": "yshrsmz/BuildKonfig",
@@ -174,7 +184,7 @@
       "state": "merged",
       "number": 398,
       "type": "User",
-      "stars": 1225
+      "stars": 1223
     },
     {
       "repo": "yshrsmz/cc-plugins",
@@ -204,7 +214,7 @@
       "state": "merged",
       "number": 394,
       "type": "User",
-      "stars": 1225
+      "stars": 1223
     },
     {
       "repo": "yshrsmz/mewbell",
@@ -284,7 +294,7 @@
       "state": "merged",
       "number": 388,
       "type": "User",
-      "stars": 1225
+      "stars": 1223
     },
     {
       "repo": "yshrsmz/cc-plugins",
@@ -493,16 +503,6 @@
       "created_at": "2026-10-22T05:03:59Z",
       "state": "merged",
       "number": 37,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/cc-plugins",
-      "title": "feat: add Codex plugin marketplace support",
-      "url": "https://github.com/yshrsmz/cc-plugins/pull/36",
-      "created_at": "2026-10-22T02:15:56Z",
-      "state": "merged",
-      "number": 36,
       "type": "User",
       "stars": 0
     }
