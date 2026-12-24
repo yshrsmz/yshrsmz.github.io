@@ -31,7 +31,7 @@
     "postcss-import": "17.0.1",
     "postcss-nesting": "14.0.3",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "satori": "0.65.0",
+    "satori": "0.67.0",
     "sitemap": "10.0.0",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
