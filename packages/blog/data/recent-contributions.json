@@ -1,11 +1,51 @@
 {
-  "updated_at": 1798071746486,
+  "updated_at": 1798417545612,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
     "avatar": "https://avatars.githubusercontent.com/u/654889?v=4"
   },
   "prs": [
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(pr-check): order the flow, read outdated code from hunks, and settle rewrites, policies, and refetches",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/60",
+      "created_at": "2026-12-25T04:50:40Z",
+      "state": "merged",
+      "number": 60,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(pr-check): settle reviewer attribution, outcome checks, stale approvals, and others' outcome reports",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/58",
+      "created_at": "2026-12-25T03:56:31Z",
+      "state": "merged",
+      "number": 58,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/cc-plugins",
+      "title": "fix(pr-check): cover merged PRs, mixed decisions, outcome reports, and missing commits",
+      "url": "https://github.com/yshrsmz/cc-plugins/pull/56",
+      "created_at": "2026-12-24T09:12:52Z",
+      "state": "merged",
+      "number": 56,
+      "type": "User",
+      "stars": 0
+    },
+    {
+      "repo": "yshrsmz/BuildKonfig",
+      "title": "docs: slim down README",
+      "url": "https://github.com/yshrsmz/BuildKonfig/pull/403",
+      "created_at": "2026-12-24T04:03:59Z",
+      "state": "open",
+      "number": 403,
+      "type": "User",
+      "stars": 1224
+    },
     {
       "repo": "AndroidDagashi/androiddagashi.github.io",
       "title": "ci: serialize GitHub Pages deployments",
@@ -164,7 +204,7 @@
       "state": "merged",
       "number": 400,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/BuildKonfig",
@@ -174,7 +214,7 @@
       "state": "merged",
       "number": 399,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/BuildKonfig",
@@ -184,7 +224,7 @@
       "state": "merged",
       "number": 398,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/cc-plugins",
@@ -214,7 +254,7 @@
       "state": "merged",
       "number": 394,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/mewbell",
@@ -294,7 +334,7 @@
       "state": "merged",
       "number": 388,
       "type": "User",
-      "stars": 1223
+      "stars": 1224
     },
     {
       "repo": "yshrsmz/cc-plugins",
@@ -463,46 +503,6 @@
       "created_at": "2026-10-23T12:13:14Z",
       "state": "merged",
       "number": 216,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "refactor(app): private なフィールドを持つ部品を state の子モジュールへ出す",
-      "url": "https://github.com/yshrsmz/mewgit/pull/215",
-      "created_at": "2026-10-22T16:20:54Z",
-      "state": "merged",
-      "number": 215,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "refactor(graph): GraphState の cursor / scroll を private にし、跳ばす経路を set_cursor に寄せる",
-      "url": "https://github.com/yshrsmz/mewgit/pull/214",
-      "created_at": "2026-10-22T15:52:55Z",
-      "state": "merged",
-      "number": 214,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "test(git_read): 追跡設定の組み立てを TestRepo のヘルパーに寄せる",
-      "url": "https://github.com/yshrsmz/mewgit/pull/213",
-      "created_at": "2026-10-22T15:45:40Z",
-      "state": "merged",
-      "number": 213,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/cc-plugins",
-      "title": "feat(code-quality): add cross-host simplify skill",
-      "url": "https://github.com/yshrsmz/cc-plugins/pull/37",
-      "created_at": "2026-10-22T05:03:59Z",
-      "state": "merged",
-      "number": 37,
       "type": "User",
       "stars": 0
     }
