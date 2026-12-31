@@ -1,11 +1,21 @@
 {
-  "updated_at": 1798417545612,
+  "updated_at": 1798676582082,
   "user": {
     "name": "Yasuhiro SHIMIZU",
     "username": "yshrsmz",
     "avatar": "https://avatars.githubusercontent.com/u/654889?v=4"
   },
   "prs": [
+    {
+      "repo": "yshrsmz/zmk-keyboard-torabo-tsuki-lp",
+      "title": "トラックボールなし構成のcentralファームウェアを追加",
+      "url": "https://github.com/yshrsmz/zmk-keyboard-torabo-tsuki-lp/pull/1",
+      "created_at": "2026-12-28T05:53:59Z",
+      "state": "open",
+      "number": 1,
+      "type": "User",
+      "stars": 0
+    },
     {
       "repo": "yshrsmz/cc-plugins",
       "title": "fix(pr-check): order the flow, read outdated code from hunks, and settle rewrites, policies, and refetches",
@@ -483,26 +493,6 @@
       "created_at": "2026-10-23T16:24:37Z",
       "state": "merged",
       "number": 217,
-      "type": "User",
-      "stars": 0
-    },
-    {
-      "repo": "yshrsmz/changelog-compose",
-      "title": "chore(openspec): migrate to the skills-based layout",
-      "url": "https://github.com/yshrsmz/changelog-compose/pull/138",
-      "created_at": "2026-10-23T14:52:34Z",
-      "state": "merged",
-      "number": 138,
-      "type": "User",
-      "stars": 6
-    },
-    {
-      "repo": "yshrsmz/mewgit",
-      "title": "refactor(app): BranchState / StashState / PrState の cursor と一覧を private にする",
-      "url": "https://github.com/yshrsmz/mewgit/pull/216",
-      "created_at": "2026-10-23T12:13:14Z",
-      "state": "merged",
-      "number": 216,
       "type": "User",
       "stars": 0
     }
