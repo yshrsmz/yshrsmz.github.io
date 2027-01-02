@@ -8,8 +8,8 @@
   },
   "devDependencies": {
     "@types/node": "24.19.5",
-    "rolldown": "1.5.1",
-    "typescript": "7.0.2"
+    "rolldown": "1.6.0",
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@actions/core": "3.0.1",

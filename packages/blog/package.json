@@ -26,17 +26,17 @@
     "date-fns": "4.4.0",
     "fast-glob": "3.3.3",
     "feed": "6.0.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "postcss": "8.5.35",
     "postcss-import": "17.0.1",
     "postcss-nesting": "14.0.3",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "satori": "0.67.0",
+    "satori": "0.67.1",
     "sitemap": "10.0.0",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitepress": "2.0.0-alpha.21",
-    "vue": "3.5.47"
+    "vue": "3.5.48"
   },
   "dependencies": {
     "@vueuse/core": "15.1.0"
